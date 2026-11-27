@@ -5,11 +5,9 @@ description: Frontend web development coding standard and reference distilled fr
 
 # Frontend Web Development — HTML, CSS & JavaScript
 
-**Source video:** [Frontend Web Development Full Course for Beginners – HTML, CSS & JavaScript](https://www.youtube.com/watch?v=zoPcpD0EEMs)
-**Channel:** Practical Web Dev · **Length:** 11:47:19 · **Published:** 2026-09-11 · **80 chapters**
+Build a real multi-page site from scratch, then restyle it until it works on mobile, then add JavaScript. Vanilla HTML, CSS, JavaScript — no frameworks, no libraries, no `var`. Everything below comes from one source. Nothing is imported from elsewhere. Nothing is invented.
 
-A coding standard and reference taken from one video. Nothing here is imported from elsewhere and nothing is invented; where the instructor never stated a value, or the auto-caption garbled one, the reference files say so instead of guessing.
-
+## Agent Rules
 This file stays short on purpose. The material lives in four reference files — open only the one the task needs.
 
 ## Agent Rules
@@ -106,3 +104,5 @@ Section names below resolve to headings inside the reference file for that part.
 - **A few values are irretrievably garbled** — some hex colours, the email regex literal, and a handful of pixels he read off screen without saying aloud. Each is flagged inline as "garbled" or "not recoverable". Do not present those as his exact values.
 - The video shows code on screen that is never spoken. Anything that looks like a complete file is assembled from his dictated lines, not transcribed from a recording.
 - Promotional links from the video are omitted.
+
+Inspired from this video.
