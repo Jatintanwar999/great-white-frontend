@@ -12,7 +12,7 @@ Everything visual lives here. The rule under all of it: **a value appears once, 
 }
 
 :root {
-  /* Palette */
+  /* Palette — the navy, accent and teal below are fallback defaults; replace them with the brief's own brand colours when it specifies any. */
   --color-primary:   #022c58;
   --color-accent:    #0076dc;
   --color-teal:      #078f83;
