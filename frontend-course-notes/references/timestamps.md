@@ -1,8 +1,6 @@
 # Timestamp index — all 80 chapters
 
-Every chapter of the [source video](https://www.youtube.com/watch?v=zoPcpD0EEMs) with its start time, grouped by part. Use it to point at the right moment of the video.
-
-**Video:** [Frontend Web Development Full Course for Beginners – HTML, CSS & JavaScript](https://www.youtube.com/watch?v=zoPcpD0EEMs) · 11:47:19 · Practical Web Dev
+Every chapter with its start time, grouped by part.
 
 Part of the [Frontend Web Development skill](../SKILL.md).
 

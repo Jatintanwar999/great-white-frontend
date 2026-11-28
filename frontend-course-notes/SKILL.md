@@ -1,14 +1,11 @@
 ---
-name: frontend-web-dev-course
-description: Frontend web development coding standard and reference distilled from an 11h47m "Frontend Web Development Full Course for Beginners – HTML, CSS & JavaScript" video by Practical Web Dev. A short hub: hard agent rules for writing vanilla HTML/CSS/JS, the routing table to load only what a task needs, and a quick-reference index. Detailed material lives in references/html.md, css.md, js.md and timestamps.md. Use when writing or explaining vanilla frontend code, or when teaching HTML, CSS or JavaScript concepts in course order.
+name: frontend-course-notes
+description: Complete frontend course notes covering HTML, CSS and JavaScript from the ground up — tags and attributes, semantic landmarks, the box model, flexbox, grid, media queries, variables, the DOM, events, data types, and two full builds (a tip calculator and a custom form validation form), plus a chapter timestamp index. A short hub with a routing table, so only the reference file a task needs gets loaded. Use when explaining a frontend concept from first principles or teaching HTML, CSS or JavaScript in course order. For writing production frontend code, use vanilla-frontend-builder instead.
 ---
 
 # Frontend Web Development — HTML, CSS & JavaScript
 
 Build a real multi-page site from scratch, then restyle it until it works on mobile, then add JavaScript. Vanilla HTML, CSS, JavaScript — no frameworks, no libraries, no `var`. Everything below comes from one source. Nothing is imported from elsewhere. Nothing is invented.
-
-## Agent Rules
-This file stays short on purpose. The material lives in four reference files — open only the one the task needs.
 
 ## Agent Rules
 
